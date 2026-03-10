@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="80db25e4-31a4-4d25-aa5e-2cb708fabf76" name="默认更改列表" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DefaultGradleProjectSettings">
+    <option name="isMigrated" value="true" />
+  </component>
+  <component name="FavoritesManager">
+    <favorites_list name="test" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+        <option value="Singleton" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectId" id="32jhvB4VBkYC3JPj8Fp00Qri9Le" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showExcludedFiles" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="aspect.path.notification.shown" value="true" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/../java/test1" />
+    <property name="node.js.detected.package.eslint" value="true" />
+    <property name="node.js.detected.package.tslint" value="true" />
+    <property name="node.js.path.for.package.eslint" value="project" />
+    <property name="node.js.path.for.package.tslint" value="project" />
+    <property name="node.js.selected.package.eslint" value="(autodetect)" />
+    <property name="node.js.selected.package.tslint" value="(autodetect)" />
+    <property name="nodejs_interpreter_path.stuck_in_default_project" value="undefined stuck path" />
+    <property name="nodejs_npm_path_reset_for_default_project" value="true" />
+    <property name="project.structure.last.edited" value="模块" />
+    <property name="project.structure.proportion" value="0.0" />
+    <property name="project.structure.side.proportion" value="0.0" />
+    <property name="settings.editor.selected.configurable" value="project.propCompiler" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="J1_basis.array" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.YangHui">
+    <configuration name="BookName" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="J3_nucleus.Collection.BookName" />
+      <module name="test" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="J3_nucleus.Collection.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Giant" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="J3_nucleus.Collection.Giant" />
+      <module name="test" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="J3_nucleus.Collection.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Gobang" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="J1_basis.array.Gobang" />
+      <module name="test" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="J1_basis.array.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="NineGrids" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="J1_basis.array.NineGrids" />
+      <module name="test" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="J1_basis.array.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="YangHui" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="J1_basis.array.YangHui" />
+      <module name="test" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="J1_basis.array.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.YangHui" />
+        <item itemvalue="Application.Gobang" />
+        <item itemvalue="Application.NineGrids" />
+        <item itemvalue="Application.BookName" />
+        <item itemvalue="Application.Giant" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="80db25e4-31a4-4d25-aa5e-2cb708fabf76" name="默认更改列表" comment="" />
+      <created>1645789286747</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1645789286747</updated>
+      <workItem from="1645789288744" duration="7734000" />
+      <workItem from="1646116585304" duration="8026000" />
+      <workItem from="1646204285555" duration="7352000" />
+      <workItem from="1646211892405" duration="24000" />
+      <workItem from="1646288274155" duration="3321000" />
+      <workItem from="1646298483695" duration="14157000" />
+      <workItem from="1646457498816" duration="11331000" />
+      <workItem from="1646560678362" duration="6342000" />
+      <workItem from="1646567633201" duration="1008000" />
+      <workItem from="1646568881740" duration="961000" />
+      <workItem from="1646737449428" duration="4000" />
+      <workItem from="1646828064861" duration="4083000" />
+      <workItem from="1646888688728" duration="9725000" />
+      <workItem from="1646922643584" duration="1815000" />
+      <workItem from="1647001642712" duration="5447000" />
+      <workItem from="1647059543337" duration="4658000" />
+      <workItem from="1647091666023" duration="3810000" />
+      <workItem from="1647155912234" duration="11447000" />
+      <workItem from="1647219125985" duration="7000" />
+      <workItem from="1647244726549" duration="5368000" />
+      <workItem from="1647308035837" duration="12780000" />
+      <workItem from="1647352195668" duration="4259000" />
+      <workItem from="1647434306893" duration="3241000" />
+      <workItem from="1647777889206" duration="637000" />
+      <workItem from="1647779837806" duration="1424000" />
+      <workItem from="1647829989807" duration="4626000" />
+      <workItem from="1647949287379" duration="810000" />
+      <workItem from="1648016203321" duration="2342000" />
+      <workItem from="1648259133841" duration="3196000" />
+      <workItem from="1648278354274" duration="3698000" />
+      <workItem from="1650781836052" duration="7337000" />
+      <workItem from="1650791327334" duration="4612000" />
+      <workItem from="1757940122859" duration="96000" />
+      <workItem from="1758357327296" duration="52000" />
+      <workItem from="1758357596726" duration="75000" />
+      <workItem from="1758531784039" duration="2000" />
+      <workItem from="1765894917128" duration="961000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TodoView">
+    <todo-panel id="selected-file">
+      <is-autoscroll-to-source value="true" />
+    </todo-panel>
+    <todo-panel id="all">
+      <are-packages-shown value="true" />
+      <is-autoscroll-to-source value="true" />
+    </todo-panel>
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="1" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="484" y="214" key="#com.intellij.fileTypes.FileTypeChooser" timestamp="1758357606261">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="484" y="214" key="#com.intellij.fileTypes.FileTypeChooser/0.0.1536.824@0.0.1536.824" timestamp="1758357606261" />
+    <state x="620" y="301" key="#com.intellij.ide.util.projectWizard.JdkChooserPanel.MyDialog" timestamp="1757940180095">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="620" y="301" key="#com.intellij.ide.util.projectWizard.JdkChooserPanel.MyDialog/0.0.1536.824@0.0.1536.824" timestamp="1757940180095" />
+    <state x="549" y="167" key="FileChooserDialogImpl" timestamp="1765895882867">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="549" y="167" key="FileChooserDialogImpl/0.0.1536.824@0.0.1536.824" timestamp="1765895882867" />
+    <state width="1493" height="211" key="GridCell.Tab.0.bottom" timestamp="1765895884427">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1493" height="211" key="GridCell.Tab.0.bottom/0.0.1536.824@0.0.1536.824" timestamp="1765895884427" />
+    <state width="1493" height="211" key="GridCell.Tab.0.center" timestamp="1765895884427">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1493" height="211" key="GridCell.Tab.0.center/0.0.1536.824@0.0.1536.824" timestamp="1765895884427" />
+    <state width="1493" height="211" key="GridCell.Tab.0.left" timestamp="1765895884427">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1493" height="211" key="GridCell.Tab.0.left/0.0.1536.824@0.0.1536.824" timestamp="1765895884427" />
+    <state width="1493" height="211" key="GridCell.Tab.0.right" timestamp="1765895884427">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1493" height="211" key="GridCell.Tab.0.right/0.0.1536.824@0.0.1536.824" timestamp="1765895884427" />
+    <state x="262" y="54" key="SettingsEditor" timestamp="1765895233615">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="262" y="54" key="SettingsEditor/0.0.1536.824@0.0.1536.824" timestamp="1765895233615" />
+    <state x="458" y="236" key="com.intellij.ide.util.TipDialog" timestamp="1765894943781">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="458" y="236" key="com.intellij.ide.util.TipDialog/0.0.1536.824@0.0.1536.824" timestamp="1765894943781" />
+  </component>
+  <component name="masterDetails">
+    <states>
+      <state key="ArtifactsStructureConfigurable.UI">
+        <settings>
+          <artifact-editor />
+          <splitter-proportions>
+            <option name="proportions">
+              <list>
+                <option value="0.2" />
+              </list>
+            </option>
+          </splitter-proportions>
+        </settings>
+      </state>
+      <state key="FacetStructureConfigurable.UI">
+        <settings>
+          <splitter-proportions>
+            <option name="proportions">
+              <list>
+                <option value="0.2" />
+              </list>
+            </option>
+          </splitter-proportions>
+        </settings>
+      </state>
+      <state key="GlobalLibrariesConfigurable.UI">
+        <settings>
+          <splitter-proportions>
+            <option name="proportions">
+              <list>
+                <option value="0.2" />
+              </list>
+            </option>
+          </splitter-proportions>
+        </settings>
+      </state>
+      <state key="JdkListConfigurable.UI">
+        <settings>
+          <splitter-proportions>
+            <option name="proportions">
+              <list>
+                <option value="0.2" />
+              </list>
+            </option>
+          </splitter-proportions>
+        </settings>
+      </state>
+      <state key="ModuleStructureConfigurable.UI">
+        <settings>
+          <last-edited>test</last-edited>
+          <splitter-proportions>
+            <option name="proportions">
+              <list>
+                <option value="0.2" />
+                <option value="0.6" />
+              </list>
+            </option>
+          </splitter-proportions>
+        </settings>
+      </state>
+      <state key="ProjectLibrariesConfigurable.UI">
+        <settings>
+          <splitter-proportions>
+            <option name="proportions">
+              <list>
+                <option value="0.2" />
+              </list>
+            </option>
+          </splitter-proportions>
+        </settings>
+      </state>
+      <state key="ScopeChooserConfigurable.UI">
+        <settings>
+          <splitter-proportions>
+            <option name="proportions">
+              <list>
+                <option value="0.2" />
+              </list>
+            </option>
+          </splitter-proportions>
+        </settings>
+      </state>
+    </states>
+  </component>
+</project>

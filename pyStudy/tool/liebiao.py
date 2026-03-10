@@ -1,0 +1,10 @@
+list1=[21,25,21,23,22,20]
+print(list1)
+list1.append(31)
+print(list1)
+list1.extend([29,33,30])
+print(list1)
+first=list1[0]
+last=list1[len(list1)-1]
+print(first,last)
+print(f"31的位置：",list1.index(31))

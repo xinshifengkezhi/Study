@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    文本框：<input type="text" placeholder="输入用户名">
+    <br><br>
+    密码框：<input type="password" placeholder="输入密码">
+    <br><br>
+    <!-- 用name属性可以将需要单选的归为一类，name值任意，checked属性是默认选项 -->
+    <!-- label的两种用法 -->
+    性别：
+        <label for="man">男</label><input type="radio" name="性别" id="man" checked> 
+        <label>女<input type="radio" name="性别"></label>
+    <br><br>
+    多选：今天<input type="checkbox">明天<input type="checkbox">
+    <br><br>
+    <!-- multiple文件多选属性 -->
+    上传文件：<input type="file" multiple>
+    <br><br>
+    <!-- 复选框，checked是默认选中 -->
+    <input type="checkbox">我同意
+    <br><br>
+    <!-- 下拉框 -->
+    城市：
+    <select>
+        <option>北京</option>
+        <option>上海</option>
+        <option>广东</option>
+        <option selected>深圳</option>
+    </select>
+    <br><br>
+    <!-- 文本域，可换行 -->
+    <textarea placeholder="发布评论" ></textarea>
+    <br><br>
+    <!-- 按钮 button是普通按钮，配合js使用，reset是重置按钮，submit是提交按钮（默认属性） -->
+    <button type="button">登录</button>
+    <div>div独占一行 </div>
+    <div>div独占一行 </div>
+    <span>span不会换行</span>
+    <span>span不会换行</span>
+</body>
+</html>
